@@ -1,5 +1,5 @@
 {% set name = "nexusformat" %}
-{% set version = "2.1.0" %}
+{% set version = "2.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 0d709cf17e0bb4eb20e7b7f98e0f8d2642b96351e7daf483dbe92f4fcee27bf2
+  sha256: 09810fe5bd71deabc5fffd9ee7650e2e579f267572928eaa6bda05f5bf13a374
 
 build:
   number: 0
